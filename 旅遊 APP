@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大阪自由行規劃</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 模擬手機螢幕的中央區塊 */
+        .app-container {
+            max-width: 420px; /* 模擬手機寬度 */
+            min-height: 100vh;
+            margin: 0 auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
